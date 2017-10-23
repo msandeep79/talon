@@ -1,4 +1,5 @@
 from __future__ import absolute_import
+import utils.session
 from talon.signature import EXTRACTOR_FILENAME, EXTRACTOR_DATA
 from talon.signature.learning.classifier import train, init
 
